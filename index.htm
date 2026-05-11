@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reseller Buku [Nama Brand] - Bisnis Modal Minim</title>
+    
+    <!-- SEO & Fonts -->
+    <meta name="description" content="Daftar reseller buku dengan sistem dropship mudah dan komisi besar.">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+
+    <style>
+        /* =========================================
+           KONFIGURASI WARNA & JARAK (EDIT DI SINI)
+           ========================================= */
+        :root {
+            --primary: #1e40af;       /* Biru Tua (Profesional) */
+            --accent: #fbbf24;        /* Kuning (Pemicu Klik) */
+            --dark: #0f172a;          /* Warna Teks Utama */
+            --light: #f8fafc;         /* Background Sekunder */
+            --white: #ffffff;
+            --radius: 12px;
+            --shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        }
+
+        /* RESET DASAR */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: 'Plus Jakarta Sans', sans-serif; 
+            color: var(--dark); 
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        .container { 
+            width: 90%; 
+            max-width: 1100px; 
+            margin: 0 auto; 
+        }
+
+        /* HERO SECTION (MOBILE FIRST) */
+        .hero { 
+            padding: 60px 0; 
+            text-align: center;
+            background: radial-gradient(circle at top right, #eff6ff, #ffffff);
+        }
+        .hero h1 { 
+            font-size: 2rem; /* Mobile */
+            font-weight: 800; 
+            line-height: 1.2; 
+            margin-bottom: 20px;
+            color: var(--primary);
+        }
+        .hero p { font-size: 1.1rem; margin-bottom: 30px; opacity: 0.8; }
+
+        /* BUTTON CTA */
+        .btn {
+            display: inline-block;
+            background: var(--accent);
+            color: #000;
+            padding: 18px 30px;
+            border-radius: var(--radius);
+            text-decoration: none;
+            font-weight: 800;
+            box-shadow: 0 4px 0 #d97706; /* Efek 3D Kuat */
+            transition: all 0.2s ease;
+            width: 100%; /* Mobile full width */
+            max-width: 350px;
+        }
+        .btn:active { transform: translateY(3px); box-shadow: none; }
+
+        /* GRID KEUNTUNGAN */
+        .benefit-grid {
+            display: grid;
+            grid-template-columns: 1fr; /* Default Mobile */
+            gap: 20px;
+            padding: 40px 0;
+        }
+        .card {
+            background: var(--white);
+            padding: 30px;
+            border-radius: var(--radius);
+            border: 1px solid #e2e8f0;
+            box-shadow: var(--shadow);
+            text-align: center;
+        }
+        .card h3 { margin-bottom: 10px; color: var(--primary); }
+
+        /* TESTIMONIAL */
+        .testimonial {
+            background: var(--primary);
+            color: var(--white);
+            padding: 50px 20px;
+            border-radius: 25px;
+            text-align: center;
+            margin: 40px 0;
+        }
+
+        /* =========================================
+           RESPONSIVE BREAKPOINTS (RAHASIA "KUAT")
+           ========================================= */
+        
+        /* TABLET (min-width: 768px) */
+        @media (min-width: 768px) {
+            .hero h1 { font-size: 3rem; }
+            .benefit-grid { grid-template-columns: repeat(2, 1fr); }
+            .btn { width: auto; }
+        }
+
+        /* DESKTOP (min-width: 1024px) */
+        @media (min-width: 1024px) {
+            .hero { padding: 100px 0; }
+            .hero h1 { font-size: 3.5rem; max-width: 900px; margin: 0 auto 25px; }
+            .benefit-grid { grid-template-columns: repeat(4, 1fr); } /* 4 Kolom Sejajar */
+            .card { text-align: left; }
+        }
+
+        footer { padding: 40px; text-align: center; background: var(--light); font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Jual Buku Best-Seller Tanpa Modal Stok Barang!</h1>
+            <p>Dapatkan penghasilan dari rumah dengan sistem dropship yang sudah teruji.</p>
+            <a href="#" class="btn">DAFTAR RESELLER SEKARANG</a>
+        </div>
+    </section>
+
+    <div class="container">
+        <div class="benefit-grid">
+            <div class="card">
+                <h3>💰 Komisi 30%</h3>
+                <p>Keuntungan bersih tinggi dari setiap buku yang terjual.</p>
+            </div>
+            <div class="card">
+                <h3>🚚 Full Dropship</h3>
+                <p>Kami yang packing dan kirim. Anda cukup promosi saja.</p>
+            </div>
+            <div class="card">
+                <h3>📸 Materi Iklan</h3>
+                <p>Konten foto & video jualan sudah kami sediakan gratis.</p>
+            </div>
+            <div class="card">
+                <h3>💬 Grup Support</h3>
+                <p>Bimbingan intensif cara jualan laris di WhatsApp & TikTok.</p>
+            </div>
+        </div>
+
+        <section class="testimonial">
+            <h2>"Modal HP doang, bisa bantu suami bayar cicilan dari jualan buku. Support sistemnya juara!"</h2>
+            <p style="margin-top:15px; opacity: 0.9;">— Bunda Maya, Reseller Surabaya</p>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 [Nama Brand Anda]. Dibuat untuk kesuksesan literasi Indonesia.</p>
+    </footer>
+
+</body>
+</html>
